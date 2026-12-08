@@ -1,0 +1,15 @@
+customerFullName = input("Enter your Full name: ")
+customerAge = int(input("Enter your age: "))
+customerPhoneNumber = input("Enter your phone number: ")
+customerAccountBalance = float(input("Enter your account balance: "))
+isAccount_active = input("Is your account active(yes/no): ").lower()
+
+account_status = isAccount_active == "yes"
+print("========================================")
+print("********* Customer Profile ************")
+print(f"Name: {customerFullName}")
+print(f"Age: {customerAge}")
+print(f"Phone Number: {customerPhoneNumber}")
+print(f"Account Balance: {customerAccountBalance:.2f} ")
+print(f"Active Account: {account_status}")
+print("========================================")
